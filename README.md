@@ -1,34 +1,54 @@
-<p align="center"><img src="assets/profile-header.svg" alt="Nargiza Alijonova · Diana — Software Engineer | Full-Stack Developer &amp; AI Engineer, based in South Korea" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="Hey! I'm Diana — Nargiza Alijonova" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/alijonovanargiza28">GitHub</a> &nbsp;·&nbsp;
-  <a href="mailto:alijonovanargiza38@gmail.com">Email</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3300&amp;pause=1000&amp;color=D3B8D8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineer;Full-Stack+Developer;AI+Engineer;Computer+Vision+Developer;Building+Intelligent+Applications;Turning+Ideas+Into+Real+Products">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3300&amp;pause=1000&amp;color=725482&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineer;Full-Stack+Developer;AI+Engineer;Computer+Vision+Developer;Building+Intelligent+Applications;Turning+Ideas+Into+Real+Products">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3300&amp;pause=1000&amp;color=725482&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineer;Full-Stack+Developer;AI+Engineer;Computer+Vision+Developer;Building+Intelligent+Applications;Turning+Ideas+Into+Real+Products" alt="Software Engineer · Full-Stack Developer · AI Engineer" width="700">
+</picture>
 </p>
 
-<img align="right" src="assets/developer.svg" alt="Illustration of a woman coding at a laptop" width="150">
+<img align="right" src="assets/developer.svg" alt="Illustration of a woman coding at a laptop" width="280">
 
-## About me
+**👩‍💻 South Korea-based Full-Stack &amp; AI Engineer**
 
-I build scalable web applications across the full stack, from frontend and backend architecture to database design, API development and cloud deployment. My work includes multilingual marketplaces and applied machine learning and computer vision prototypes. I value clean, maintainable code, thoughtful interfaces and reliable systems.
+**💼 3+ years of software development experience**
 
-I graduated from **Sunmoon University** in 2024 with a major in English. I am open to **Full-Stack Developer** and **AI Engineer** opportunities in South Korea.
+**🎓 Sunmoon University — Class of 2024**
 
-한국에 거주하는 풀스택 개발자 및 AI 엔지니어입니다. 웹 애플리케이션 개발, 백엔드 API 설계, 데이터베이스 아키텍처, 머신러닝 및 컴퓨터 비전 프로젝트 경험을 보유하고 있습니다. 선문대학교를 졸업했으며, 한국에서 새로운 소프트웨어 개발 및 AI 엔지니어링 분야의 기회를 찾고 있습니다.
+**🛠️ Building end-to-end applications: frontend, backend, databases, APIs, and cloud deployment**
+
+**🧠 Developing Machine Learning, Computer Vision, and AI-powered applications**
+
+**🚀 Building multilingual marketplaces and intelligent software solutions**
+
+**🌱 Passionate about clean code, thoughtful design, reliable systems, and practical intelligence**
+
+**🌍 Uzbek · English · Korean**
 
 <br clear="right">
 
-## Technical toolkit
+🇰🇷 한국 거주 풀스택 개발자 및 AI 엔지니어 | 선문대학교 졸업 | TypeScript · Python · 웹 개발 · 머신러닝 · 컴퓨터 비전
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## Languages and Tools
+
+Hover over an icon to see its name.
 
 <table>
-<tr><td valign="top"><strong>Frontend development</strong></td><td><img src="assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="28" height="28"> <img src="assets/icons/react.svg" alt="React" title="React" width="28" height="28"> <img src="assets/icons/nextdotjs.svg" alt="Next.js" title="Next.js" width="28" height="28"> <img src="assets/icons/mui.svg" alt="Material UI" title="Material UI" width="28" height="28"><br>JavaScript · TypeScript · React · Next.js · HTML5 · CSS3 · SCSS · Material UI · React Query · Apollo Client · Axios · Redux Toolkit · React Router · styled-components · i18next · Swiper<br><sub>Responsive design · State management · Server- and client-side rendering · Multilingual interfaces</sub></td></tr>
-<tr><td valign="top"><strong>Backend &amp; API engineering</strong></td><td><img src="assets/icons/nodedotjs.svg" alt="Node.js" title="Node.js" width="28" height="28"> <img src="assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="28" height="28"> <img src="assets/icons/graphql.svg" alt="GraphQL" title="GraphQL" width="28" height="28"> <img src="assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="28" height="28"><br>Node.js · NestJS · Express.js · Python · FastAPI · GraphQL · REST · Apollo Server · WebSocket · Socket.IO · JWT · Multer · Swagger<br><sub>Authentication and RBAC · Guards and decorators · Dependency injection · Middleware · DTO validation</sub></td></tr>
-<tr><td valign="top"><strong>Database &amp; architecture</strong></td><td><img src="assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="28" height="28"> <img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="28" height="28"> <img src="assets/icons/prisma.svg" alt="Prisma" title="Prisma" width="28" height="28"><br>MongoDB · Mongoose · MongoDB Atlas · PostgreSQL · Prisma<br><sub>Schema design · ER modeling · Relationships · Indexing · MVC · Modular monorepos</sub></td></tr>
-<tr><td valign="top"><strong>AI &amp; machine learning</strong></td><td><img src="assets/icons/python.svg" alt="Python" title="Python" width="28" height="28"> <img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="28" height="28"> <img src="assets/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="28" height="28"> <img src="assets/icons/ultralytics.svg" alt="Ultralytics YOLO" title="Ultralytics YOLO" width="28" height="28"><br>Python · PyTorch · NumPy · Pandas · OpenCV · YOLO · Roboflow<br><sub>Computer vision · Object detection · Image classification · Dataset preparation and annotation · Model training, evaluation and inference</sub></td></tr>
-<tr><td valign="top"><strong>DevOps &amp; cloud</strong></td><td><img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="28" height="28"> <img src="assets/icons/linux.svg" alt="Linux" title="Linux" width="28" height="28"> <img src="assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="28" height="28"> <img src="assets/icons/caddy.svg" alt="Caddy" title="Caddy" width="28" height="28"><br>Linux · Ubuntu · Docker · Docker Compose · Nginx · Caddy · VPS · Git · GitHub · GitHub Actions<br><sub>DNS · HTTPS/TLS · Reverse proxies · Environment configuration</sub></td></tr>
-<tr><td valign="top"><strong>Testing &amp; development tools</strong></td><td><img src="assets/icons/jest.svg" alt="Jest" title="Jest" width="28" height="28"> <img src="assets/icons/pytest.svg" alt="pytest" title="pytest" width="28" height="28"> <img src="assets/icons/jupyter.svg" alt="Jupyter Notebook" title="Jupyter Notebook" width="28" height="28"> <img src="assets/icons/googlecolab.svg" alt="Google Colab" title="Google Colab" width="28" height="28"><br>Jest · pytest · Supertest · ESLint · Prettier · Postman · VS Code · Jupyter Notebook · Google Colab<br><sub>API testing · Debugging · Technical documentation</sub></td></tr>
+<tr><td valign="middle"><strong>🎨 Frontend</strong></td><td valign="middle"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="44" height="44"> <img src="assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="44" height="44"> <img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="44" height="44"> <img src="assets/icons/css.svg" alt="CSS3" title="CSS3" width="44" height="44"> <img src="assets/icons/sass.svg" alt="Sass" title="Sass" width="44" height="44"> <img src="assets/icons/react.svg" alt="React" title="React" width="44" height="44"> <img src="assets/icons/nextdotjs.svg" alt="Next.js" title="Next.js" width="44" height="44"> <img src="assets/icons/redux.svg" alt="Redux Toolkit" title="Redux Toolkit" width="44" height="44"> <img src="assets/icons/reactquery.svg" alt="React Query" title="React Query" width="44" height="44"> <img src="assets/icons/apollographql.svg" alt="Apollo Client" title="Apollo Client" width="44" height="44"> <img src="assets/icons/mui.svg" alt="Material UI" title="Material UI" width="44" height="44"> <img src="assets/icons/styledcomponents.svg" alt="styled-components" title="styled-components" width="44" height="44"> <img src="assets/icons/reactrouter.svg" alt="React Router" title="React Router" width="44" height="44"> <img src="assets/icons/axios.svg" alt="Axios" title="Axios" width="44" height="44"> <img src="assets/icons/i18next.svg" alt="i18next" title="i18next" width="44" height="44"> <img src="assets/icons/swiper.svg" alt="Swiper" title="Swiper" width="44" height="44"> <img src="assets/icons/ejs.svg" alt="EJS" title="EJS" width="44" height="44"> <code>SweetAlert2</code> <code>Toast UI</code></td></tr>
+<tr><td valign="middle"><strong>⚙️ Backend</strong></td><td valign="middle"><img src="assets/icons/nodedotjs.svg" alt="Node.js" title="Node.js" width="44" height="44"> <img src="assets/icons/express.svg" alt="Express.js" title="Express.js" width="44" height="44"> <img src="assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="44" height="44"> <img src="assets/icons/graphql.svg" alt="GraphQL" title="GraphQL" width="44" height="44"> <img src="assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="44" height="44"> <img src="assets/icons/socketdotio.svg" alt="Socket.IO" title="Socket.IO" width="44" height="44"> <img src="assets/icons/jsonwebtokens.svg" alt="JWT" title="JWT" width="44" height="44"> <img src="assets/icons/swagger.svg" alt="Swagger" title="Swagger" width="44" height="44"> <img src="assets/icons/pydantic.svg" alt="Pydantic" title="Pydantic" width="44" height="44"> <code>Apollo Server</code> <code>WebSocket</code> <code>Multer</code> <code>bcrypt</code> <code>class-validator</code> <code>Uvicorn</code></td></tr>
+<tr><td valign="middle"><strong>🗄️ Databases & Architecture</strong></td><td valign="middle"><img src="assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="44" height="44"> <img src="assets/icons/mongoose.svg" alt="Mongoose" title="Mongoose" width="44" height="44"> <img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44"> <img src="assets/icons/prisma.svg" alt="Prisma" title="Prisma" width="44" height="44"> <code>MongoDB Atlas</code> <code>SQL</code></td></tr>
+<tr><td valign="middle"><strong>☁️ Cloud & DevOps</strong></td><td valign="middle"><img src="assets/icons/linux.svg" alt="Linux" title="Linux" width="44" height="44"> <img src="assets/icons/ubuntu.svg" alt="Ubuntu" title="Ubuntu" width="44" height="44"> <img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44"> <img src="assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="44" height="44"> <img src="assets/icons/caddy.svg" alt="Caddy" title="Caddy" width="44" height="44"> <img src="assets/icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="44" height="44"> <img src="assets/icons/git.svg" alt="Git" title="Git" width="44" height="44"> <img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44"> <img src="assets/icons/gnubash.svg" alt="Bash" title="Bash" width="44" height="44"> <code>Docker Compose</code> <code>VPS</code></td></tr>
+<tr><td valign="middle"><strong>🧠 AI & Machine Learning</strong></td><td valign="middle"><img src="assets/icons/python.svg" alt="Python" title="Python" width="44" height="44"> <img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="44" height="44"> <img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="44" height="44"> <img src="assets/icons/pandas.svg" alt="Pandas" title="Pandas" width="44" height="44"> <img src="assets/icons/matplotlib.svg" alt="Matplotlib" title="Matplotlib" width="44" height="44"> <img src="assets/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="44" height="44"> <img src="assets/icons/ultralytics.svg" alt="Ultralytics YOLO" title="Ultralytics YOLO" width="44" height="44"> <img src="assets/icons/roboflow.svg" alt="Roboflow" title="Roboflow" width="44" height="44"> <img src="assets/icons/jupyter.svg" alt="Jupyter Notebook" title="Jupyter Notebook" width="44" height="44"> <img src="assets/icons/googlecolab.svg" alt="Google Colab" title="Google Colab" width="44" height="44"> <code>Seaborn</code> <code>Pillow</code></td></tr>
+<tr><td valign="middle"><strong>🧪 Testing & Code Quality</strong></td><td valign="middle"><img src="assets/icons/jest.svg" alt="Jest" title="Jest" width="44" height="44"> <img src="assets/icons/pytest.svg" alt="pytest" title="pytest" width="44" height="44"> <img src="assets/icons/eslint.svg" alt="ESLint" title="ESLint" width="44" height="44"> <img src="assets/icons/prettier.svg" alt="Prettier" title="Prettier" width="44" height="44"> <img src="assets/icons/ruff.svg" alt="Ruff" title="Ruff" width="44" height="44"> <img src="assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44"> <code>ts-jest</code> <code>Supertest</code> <code>mypy</code></td></tr>
+<tr><td valign="middle"><strong>🧰 Development Tools</strong></td><td valign="middle"><img src="assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="44" height="44"> <img src="assets/icons/npm.svg" alt="npm" title="npm" width="44" height="44"></td></tr>
+<tr><td valign="middle"><strong>🤖 AI Assistants</strong></td><td valign="middle"><code>OpenAI Codex</code> <code>ChatGPT</code></td></tr>
+<tr><td valign="middle"><strong>🌱 Currently Learning</strong></td><td valign="middle"><code>Large language models</code> <code>Retrieval-augmented generation</code> <code>Agentic AI</code> <code>Advanced computer vision</code> <code>MLOps</code></td></tr>
 </table>
 
-**Currently learning:** Large language models · Retrieval-augmented generation · Agentic AI · Advanced computer vision · MLOps
+<img src="assets/rainbow-divider.svg" alt="" width="100%">
 
 <details>
 <summary>Explore the technical skills map</summary>
@@ -100,7 +120,7 @@ A web booking platform described as combining product discovery and search with 
 
 ## Education & languages
 
-**Sunmoon University, South Korea** · English major · Graduated 2024
+**Sunmoon University, South Korea** · Graduated 2024
 
 Uzbek — Fluent · English — Advanced · Korean — Advanced
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Hey! I'm Diana</title><desc id="desc">Nargiza Alijonova, Software Engineer</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ebd2c4"/><stop offset=".38" stop-color="#cda8b4"/><stop offset=".72" stop-color="#aa93c5"/><stop offset="1" stop-color="#8c78ae"/></linearGradient></defs>
+<rect width="1200" height="300" rx="16" fill="#f7f2ef"/>
+<g transform="translate(600 143)"><path d="M-164 -50 C-140 -128 -52 -136 17 -115 C97 -138 164 -77 166 -9 C174 57 111 113 42 110 C-27 137 -113 101 -151 47 C-173 20 -176 -19 -164 -50Z" fill="url(#g)" opacity=".72"><animateTransform attributeName="transform" type="rotate" values="-3;3;-3" dur="12s" repeatCount="indefinite"/></path></g>
+<text x="600" y="146" fill="#302638" font-family="Arial, sans-serif" font-size="66" font-weight="700" text-anchor="middle">Hey! I'm Diana</text>
+<text x="600" y="190" fill="#514653" font-family="Arial, sans-serif" font-size="24" letter-spacing="2" text-anchor="middle">Nargiza Alijonova</text>
+</svg>
