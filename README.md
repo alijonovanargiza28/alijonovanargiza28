@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,12,20&amp;height=240&amp;section=header&amp;text=Hey!%20I%27m%20Diana&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20AI&amp;descAlignY=60&amp;descSize=19" alt="Hey! I’m Diana — Software Engineer, Full-Stack and AI" width="100%">
+  <img src="assets/header.gif" alt="Hey! I’m Diana — Software Engineer, Full-Stack and AI" width="100%">
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3500&amp;pause=1000&amp;color=8974D7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Software+Engineer;Full-Stack+Developer+%26+AI+Engineer;Building+Scalable+Web+Applications;TypeScript+%7C+Python+%7C+Artificial+Intelligence;Computer+Vision+%26+Machine+Learning;From+Ideas+to+Intelligent+Solutions;Based+in+South+Korea" alt="Full-Stack Developer and AI Engineer; building scalable web applications and practical AI solutions in South Korea">
@@ -44,21 +44,17 @@ The icons highlight selected tools used in my work; the text includes additional
 + Software Engineer · Full-Stack &amp; AI
 + Based in South Korea
 + End-to-end software solutions
-
 @@ EDUCATION @@
 + Sunmoon University
 + English Major · Class of 2024
-
 @@ SELECTED WORK @@
 + Kidify · Soully
 + SafeVision AI · FreshVision AI
-
 @@ CORE TECHNOLOGIES @@
 + TypeScript · Python · React
 + Next.js · NestJS · GraphQL
 + MongoDB · PyTorch · YOLO
 + OpenCV · Docker · Linux
-
 ! Clean code · Reliable systems
 ! Practical AI
 # Open to opportunities
