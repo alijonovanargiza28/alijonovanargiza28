@@ -80,7 +80,7 @@ A flower marketplace with product discovery, shopping and order management, supp
 - **Stack:** React · TypeScript · Express.js · MongoDB · Mongoose · EJS
 - **Status:** Live · [Visit Soully](https://soully.site)
 
-### 03 · SafeVision AI — Industrial PPE Detection
+### 03 · Sanitary AI — Industrial PPE Detection
 
 <img src="assets/projects/safevision.jpg" alt="SafeVision prototype dashboard with planned camera layout" width="700">
 
@@ -89,7 +89,7 @@ An experimental computer vision system for image-based PPE detection and anonymo
 - **Features:** YOLO image inference; experimental tracking and temporal PPE assessment; bilingual interface.
 - **Architecture:** Next.js dashboard, NestJS API, FastAPI inference service and PostgreSQL/Prisma data model.
 - **Stack:** Python · PyTorch · YOLO · OpenCV · FastAPI · NestJS · Next.js
-- **Status:** Prototype. The model supports hairnet and mask classes; broader PPE detection and multi-camera deployment are planned. Live database integration and physical-camera accuracy remain unverified.
+- **Status:** Prototype. The model supports hairnet and mask classes; broader PPE detection and multi-camera deployment are planned. Live database integration and physical-camera accuracy remain unverified. · [Repository](https://github.com/alijonovanargiza28/sanitary-ai) (private; access required).
 
 ### 04 · FreshVision AI — Fruit Quality Inspection
 
@@ -100,9 +100,16 @@ An experimental image-inspection system for fresh and rotten apples, bananas and
 - **Features:** Image inference; confidence display; review workflows; inspection history and exports.
 - **Architecture:** Next.js frontend, NestJS API and PostgreSQL/Prisma persistence, integrated with a FastAPI/YOLO inference service.
 - **Stack:** Python · PyTorch · YOLO · OpenCV · FastAPI · NestJS · PostgreSQL · Prisma · Next.js
-- **Status:** Local prototype with an unvalidated research model; not production-ready. Screenshot shows test data.
+- **Status:** Local prototype with an unvalidated research model; not production-ready. Screenshot shows test data. · [Repository](https://github.com/alijonovanargiza28/freshvision-ai) (private; access required).
 
-### 05 · Greenshop — Full-Stack Web Booking Platform
+### 05 · Lumora AI — Local Assistant and Document Retrieval
+
+A local conversational AI prototype with document upload, knowledge bases and semantic retrieval.
+
+- **Stack:** Next.js · FastAPI · Ollama · Qwen 2.5 · BGE-M3 · Qdrant · PostgreSQL
+- **Status:** Local prototype. Retrieved excerpts require human verification; production security and deployment are not established. · [Repository](https://github.com/alijonovanargiza28/lumora-ai) (private; access required).
+
+### 06 · Greenshop — Full-Stack Web Booking Platform
 
 A web booking platform described as combining product discovery and search with booking workflows and a multilingual interface.
 
